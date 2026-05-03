@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Does Money Buy Success in Football?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- AUTHOR BADGE -->
+  <div id="author-badge">
+    <span class="author-name">Rayaan Hassan</span>
+    <span class="author-divider">·</span>
+    <span class="author-reg">2023598</span>
+  </div>
+
+  <!-- PROGRESS BAR -->
+  <div id="progress-bar">
+    <div id="progress-fill"></div>
+  </div>
+
+  <!-- STEP INDICATORS -->
+  <div id="step-indicators">
+    <div class="step-dot active" data-label="Chart 1"></div>
+    <div class="step-dot" data-label="Chart 2"></div>
+    <div class="step-dot" data-label="Chart 3"></div>
+    <div class="step-dot" data-label="Chart 4"></div>
+    <div class="step-dot" data-label="Chart 5"></div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-content">
+      <div class="theme-toggle" id="theme-toggle">
+        <span class="theme-icon">🌙</span>
+        <div class="toggle-track" id="toggle-track">
+          <div class="toggle-thumb" id="toggle-thumb"></div>
+        </div>
+        <span class="theme-icon">☀️</span>
+      </div>
+      <p class="hero-eyebrow">2023 / 2024 · Top 5 European Leagues</p>
+      <h1>Does Money Buy Success<br>in Football?</h1>
+      <p class="hero-sub">
+        Every summer, clubs spend billions chasing glory. But the data from
+        Europe's top five leagues tells a more complicated story — one of
+        wasted chances, unlikely heroes, and champions who defy expectation.
+      </p>
+      <div class="scroll-hint">
+        <span>Scroll to explore</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCROLLYTELLING WRAPPER -->
+  <main id="scrolly">
+
+    <div id="sticky-chart">
+  <div id="selected-team-banner"></div>
+  <svg id="main-svg"></svg>
+  <div id="chart-tooltip"></div>
+  <div id="zoom-controls">
+    <button id="zoom-in"  title="Zoom in">+</button>
+    <button id="zoom-reset" title="Reset zoom">⊙</button>
+    <button id="zoom-out" title="Zoom out">−</button>
+  </div>
+</div>
+
+    <div id="steps">
+
+      <!-- BEAT 1 -->
+      <section class="step" data-step="1">
+        <div class="step-text">
+          <span class="step-label">ACT I</span>
+          <h2>Champions overshoot expectation</h2>
+          <p>Expected Goals (xG) measures the quality of chances a team creates.
+          The best clubs in 2023/24 didn't just create good chances —
+          they scored <em>beyond</em> what the model predicted.</p>
+          <p>Real Madrid led the way with <strong>+14.7 goals above xG</strong>,
+          followed by Leverkusen (+12.1) and Manchester City (+12.0).
+          Champions convert. That's the first truth.</p>
+          <div class="callout-card" id="callout-1">
+            💡 Hover any dot to see a club's full breakdown
+          </div>
+        </div>
+      </section>
+
+      <!-- BEAT 2 -->
+      <section class="step" data-step="2">
+        <div class="step-text">
+          <span class="step-label">ACT II</span>
+          <h2>The Liverpool paradox</h2>
+          <p>Liverpool generated an xG of <strong>90.3</strong> — the highest
+          of any team in the data. On paper, the most dangerous attack in Europe.</p>
+          <p>Yet they finished <strong>3rd</strong>, squandering over 10 goals
+          worth of chances. The gap between potential and execution cost them a title.</p>
+          <div class="callout-card" id="callout-2">
+            💡 Click any bar to highlight that club
+          </div>
+        </div>
+      </section>
+
+      <!-- BEAT 3 -->
+      <section class="step" data-step="3">
+        <div class="step-text">
+          <span class="step-label">ACT III</span>
+          <h2>Some leagues reward spending.<br>Others don't.</h2>
+          <p>Across five leagues the relationship between dominance and
+          position tells very different stories. Ligue 1 is a one-team race.
+          The Bundesliga is tighter.</p>
+          <p>Compare each league's points spread and see which competitions
+          are genuinely competitive, and which are foregone conclusions.</p>
+          <div class="callout-card" id="callout-3">
+            💡 Hover a dot to see the club, position and goals
+          </div>
+        </div>
+      </section>
+
+      <!-- BEAT 4 -->
+      <section class="step" data-step="4">
+        <div class="step-text">
+          <span class="step-label">ACT IV</span>
+          <h2>The Girona miracle</h2>
+          <p>Girona finished <strong>3rd in La Liga</strong> with 81 points and
+          +11.1 goals above xG. A club with a fraction of Real Madrid's resources,
+          outperforming the model and shocking the establishment.</p>
+          <p>They are not alone. Across Europe, small clubs punched far above
+          their weight — proof that tactics and cohesion can still compete
+          with raw financial power.</p>
+          <div class="callout-card" id="callout-4">
+            💡 Bubble size = goals scored · Click a bubble to explore
+          </div>
+        </div>
+      </section>
+
+      <!-- BEAT 5 — HISTORICAL -->
+      <section class="step" data-step="5">
+        <div class="step-text">
+          <span class="step-label">ACT V</span>
+          <h2>A decade of goals — the long view</h2>
+          <p>Zooming out to 2014–2023, the Premier League and La Liga have
+          consistently generated more goals than their rivals — but the gap
+          is narrowing as tactical evolution spreads across Europe.</p>
+          <p>The data suggests football is becoming more competitive, not less —
+          even as transfer fees reach record highs.</p>
+          <div class="callout-card" id="callout-5">
+            💡 Hover a point to see the exact season total
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- INTERACTIVE EXPLORER -->
+  <section id="explorer">
+    <div class="explorer-header">
+      <span class="step-label">EXPLORE</span>
+      <h2>Now find the story yourself</h2>
+      <p>Filter by league and metric to explore every club's 2023/24 season.</p>
+    </div>
+
+    <div class="explorer-controls">
+      <div class="control-group">
+        <label>League</label>
+        <div class="btn-group" id="league-filter">
+          <button class="filter-btn active" data-value="all">All</button>
+          <button class="filter-btn" data-value="Premier League">EPL</button>
+          <button class="filter-btn" data-value="La Liga">La Liga</button>
+          <button class="filter-btn" data-value="Bundesliga">Bundesliga</button>
+          <button class="filter-btn" data-value="Serie A">Serie A</button>
+          <button class="filter-btn" data-value="Ligue 1">Ligue 1</button>
+        </div>
+      </div>
+      <div class="control-group">
+        <label>Y Axis Metric</label>
+        <div class="btn-group" id="metric-filter">
+          <button class="filter-btn active" data-value="attack_overperformance">Goals vs xG</button>
+          <button class="filter-btn" data-value="points">Points</button>
+          <button class="filter-btn" data-value="goals_for">Goals Scored</button>
+          <button class="filter-btn" data-value="dominance_score">Dominance</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="explorer-chart"></div>
+  </section>
+
+  <!-- CONCLUSION -->
+  <section id="conclusion">
+    <div class="conclusion-content">
+      <h2>What the data tells us</h2>
+      <div class="insight-grid">
+        <div class="insight-card">
+          <span class="insight-number">+14.7</span>
+          <p>Goals above xG for Real Madrid — the highest in Europe</p>
+        </div>
+        <div class="insight-card">
+          <span class="insight-number">-10.3</span>
+          <p>Liverpool's wasted chances — most dangerous attack, 3rd place finish</p>
+        </div>
+        <div class="insight-card">
+          <span class="insight-number">5</span>
+          <p>Different stories across five leagues — no single formula for success</p>
+        </div>
+        <div class="insight-card">
+          <span class="insight-number">Girona</span>
+          <p>3rd in La Liga — proof that tactics can still challenge financial dominance</p>
+        </div>
+      </div>
+      <p class="conclusion-para">
+        Money shapes football — but it does not write the final scoreline.
+        The clubs who convert chances, stay tactically disciplined, and
+        outperform their model are the ones who make history.
+      </p>
+    </div>
+    <div class="credits">
+      <p><strong>Data Sources:</strong> Transfermarkt · FBref · football-data.co.uk</p>
+      <p><strong>Author:</strong> Rayaan Hassan : 2023598</p>
+      <p><strong>Built with:</strong> D3.js · Scrollama.js · HTML/CSS</p>
+    </div>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollama/3.2.0/scrollama.min.js"></script>
+  <script src="js/chart1.js"></script>
+  <script src="js/chart2.js"></script>
+  <script src="js/chart3.js"></script>
+  <script src="js/chart4.js"></script>
+  <script src="js/chart5.js"></script>
+  <script src="js/explorer.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
